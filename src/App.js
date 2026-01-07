@@ -8,7 +8,7 @@ function App() {
   return (
    <div className="App">
       <h1>News Application</h1>
-      <button onClick={()=> setCategory("general")}>General</button>
+      <button onClick={()=> setCategory("general")}>General News</button>
       <button onClick={()=>setCategory("technology")}>Technology</button>
       <button onClick={()=>setCategory("sports")}>Sports</button>
       <button onClick={()=>setCategory("science")}>Science</button>
